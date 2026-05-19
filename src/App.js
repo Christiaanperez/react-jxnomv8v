@@ -419,7 +419,7 @@ function Hero({ onReservar }) {
           initial={{ opacity:0 }} animate={{ opacity:1 }}
           transition={{ duration:1, delay:.85 }}
           style={{
-            fontFamily: FONTS.body, fontSize:16,
+            fontFamily: FONTS.body, fontSize:19,
             color:"rgba(212,184,150,.62)", letterSpacing:".06em",
             lineHeight: 1.75, marginBottom:44
           }}>
@@ -500,7 +500,7 @@ function Nosotros() {
           <div style={{ display:"flex", justifyContent:"center", margin:"22px 0" }}>
             <OrnaDivider width={200} opacity={.45}/>
           </div>
-          <p style={{ fontFamily:FONTS.body, fontSize:17, color:T.muted, lineHeight:1.82 }}>
+          <p style={{ fontFamily:FONTS.body, fontSize:20, color:T.muted, lineHeight:1.82 }}>
             En el corazón de Cádiz, donde la brisa atlántica se funde con los aromas de Oriente, encontrarás un refugio de sabor, hospitalidad y elegancia árabe contemporánea.
           </p>
         </FadeUp>
@@ -516,10 +516,10 @@ function Nosotros() {
               }}/>
               <div style={{ display:"flex", alignItems:"baseline", gap:12, marginBottom:10 }}>
                 <span style={{ fontFamily:"serif", fontSize:20, color:T.gold, opacity:.7 }}>{p.icon}</span>
-                <span style={{ fontFamily:FONTS.label, fontSize:10, letterSpacing:".25em", color:`rgba(201,168,76,.7)`, textTransform:"uppercase" }}>{p.es}</span>
-                <span style={{ marginLeft:"auto", fontFamily:"serif", fontSize:14, color:`rgba(201,168,76,.25)`, letterSpacing:".05em" }}>{p.ar}</span>
+                <span style={{ fontFamily:FONTS.label, fontSize:13, letterSpacing:".25em", color:`rgba(201,168,76,.7)`, textTransform:"uppercase" }}>{p.es}</span>
+                <span style={{ marginLeft:"auto", fontFamily:"serif", fontSize:17, color:`rgba(201,168,76,.25)`, letterSpacing:".05em" }}>{p.ar}</span>
               </div>
-              <p style={{ fontFamily:FONTS.body, fontSize:16, color:T.muted, lineHeight:1.76, margin:0 }}>{p.desc}</p>
+              <p style={{ fontFamily:FONTS.body, fontSize:19, color:T.muted, lineHeight:1.76, margin:0 }}>{p.desc}</p>
             </GoldCard>
           </FadeUp>
         ))}
@@ -536,12 +536,12 @@ function Nosotros() {
             <span style={{ position:"absolute", top:-18, left:"50%", transform:"translateX(-50%)", fontFamily:"Georgia", fontSize:80, color:`rgba(201,168,76,.08)`, lineHeight:1, userSelect:"none" }}>"</span>
             <p style={{
               fontFamily:FONTS.display, fontStyle:"italic",
-              fontSize:"clamp(18px,5vw,24px)", color:T.gold,
+              fontSize:"clamp(22px,6vw,28px)", color:T.gold,
               lineHeight:1.55, position:"relative", zIndex:1
             }}>
               "Les garantizamos que nuestra comida es casera y fresca. Les deseamos un buen viaje al Medio Oriente con todos sus sabores y aromas."
             </p>
-            <p style={{ marginTop:18, fontFamily:FONTS.label, fontSize:10, letterSpacing:".25em", color:`rgba(212,184,150,.35)`, textTransform:"uppercase" }}>
+            <p style={{ marginTop:18, fontFamily:FONTS.label, fontSize:13, letterSpacing:".25em", color:`rgba(212,184,150,.35)`, textTransform:"uppercase" }}>
               — Equipo Puerta del Edén
             </p>
           </div>
@@ -595,7 +595,7 @@ function Carta() {
           <div style={{ display:"flex", justifyContent:"center", margin:"20px 0" }}>
             <OrnaDivider width={200} opacity={.45}/>
           </div>
-          <p style={{ fontFamily:FONTS.body, fontSize:16, color:T.muted, lineHeight:1.78 }}>
+          <p style={{ fontFamily:FONTS.body, fontSize:19, color:T.muted, lineHeight:1.78 }}>
             Cocina árabe auténtica. Elaborada con amor, especias frescas e ingredientes de primera calidad. Halal certificado.
           </p>
         </FadeUp>
@@ -615,9 +615,9 @@ function Carta() {
                   <div style={{ flex:1 }}>
                     <div style={{ display:"flex", alignItems:"baseline", gap:10, marginBottom:5 }}>
                       <p style={{ fontFamily:FONTS.display, fontSize:19, color:T.cream, fontWeight:600, margin:0 }}>{m.title}</p>
-                      <span style={{ fontFamily:"serif", fontSize:13, color:`rgba(201,168,76,.3)` }}>{m.ar}</span>
+                      <span style={{ fontFamily:"serif", fontSize:16, color:`rgba(201,168,76,.3)` }}>{m.ar}</span>
                     </div>
-                    <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(201,168,76,.6)`, letterSpacing:".08em", margin:0 }}>{m.subtitle}</p>
+                    <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(201,168,76,.6)`, letterSpacing:".08em", margin:0 }}>{m.subtitle}</p>
                   </div>
                   <motion.button
                     onClick={() => setExpanded(expanded === m.id ? null : m.id)}
@@ -629,7 +629,7 @@ function Carta() {
                       border:`1px solid ${T.border}`,
                       borderRadius:2, cursor:"pointer",
                       padding:"9px 16px",
-                      fontFamily:FONTS.label, fontSize:10, letterSpacing:".15em",
+                      fontFamily:FONTS.label, fontSize:13, letterSpacing:".15em",
                       color:T.gold, textTransform:"uppercase",
                       transition:"background .25s"
                     }}>
@@ -664,7 +664,7 @@ function Carta() {
                             transition:"opacity .4s"
                           }}
                         />
-                        <p style={{ textAlign:"center", marginTop:10, fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.3)`, letterSpacing:".12em", textTransform:"uppercase" }}>
+                        <p style={{ textAlign:"center", marginTop:10, fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.3)`, letterSpacing:".12em", textTransform:"uppercase" }}>
                           {m.note} · IVA incluido
                         </p>
                       </div>
@@ -678,7 +678,7 @@ function Carta() {
                     <img src={m.src} alt="" style={{ width:"100%", objectFit:"cover", objectPosition:"top", opacity:.22 }}/>
                     <div style={{ position:"absolute", inset:0, background:`linear-gradient(to bottom, transparent 0%, ${T.navy} 100%)` }}/>
                     <div style={{ position:"absolute", bottom:0, left:0, right:0, textAlign:"center", padding:"0 0 10px" }}>
-                      <span style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(201,168,76,.45)`, letterSpacing:".15em", textTransform:"uppercase" }}>
+                      <span style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(201,168,76,.45)`, letterSpacing:".15em", textTransform:"uppercase" }}>
                         Toca "Ver carta" para ver el menú completo
                       </span>
                     </div>
@@ -699,9 +699,9 @@ function Carta() {
             }}>
               <span style={{ fontFamily:"serif", fontSize:22, color:T.gold }}>حلال</span>
               <span style={{ width:1, height:20, background:`rgba(201,168,76,.2)` }}/>
-              <span style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.6)`, letterSpacing:".18em", textTransform:"uppercase" }}>Cocina 100 % Halal</span>
+              <span style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.6)`, letterSpacing:".18em", textTransform:"uppercase" }}>Cocina 100 % Halal</span>
             </div>
-            <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.3)`, letterSpacing:".1em", marginTop:4 }}>
+            <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.3)`, letterSpacing:".1em", marginTop:4 }}>
               Consultanos sobre la carta de alérgenos
             </p>
           </div>
@@ -755,13 +755,13 @@ function Experiencia() {
               background:"radial-gradient(circle, rgba(201,168,76,.08) 0%, transparent 70%)" }}/>
             <p style={{
               fontFamily:FONTS.display, fontStyle:"italic",
-              fontSize:"clamp(22px,6vw,32px)", color:T.cream,
+              fontSize:"clamp(28px,7vw,38px)", color:T.cream,
               lineHeight:1.45, marginBottom:22
             }}>
               Cierra los ojos.<br/>Respira.<br/>
               <span style={{ color:T.gold }}>Estás en Oriente.</span>
             </p>
-            <p style={{ fontFamily:FONTS.body, fontSize:16, color:T.muted, lineHeight:1.8, margin:0 }}>
+            <p style={{ fontFamily:FONTS.body, fontSize:19, color:T.muted, lineHeight:1.8, margin:0 }}>
               Desde el primer sorbo de té moruno hasta el último bocado de baklava, cada instante en Puerta del Edén está diseñado para transportarte.
             </p>
           </GoldCard>
@@ -780,9 +780,9 @@ function Experiencia() {
                   cursor:"default"
                 }}>
                 <div style={{ fontSize:28, marginBottom:6, lineHeight:1 }}>{m.emoji}</div>
-                <div style={{ fontFamily:"serif", fontSize:12, color:`rgba(201,168,76,.3)`, marginBottom:6 }}>{m.ar}</div>
-                <p style={{ fontFamily:FONTS.display, fontSize:14, color:T.cream, marginBottom:6, fontWeight:500 }}>{m.label}</p>
-                <p style={{ fontFamily:FONTS.body, fontSize:13, color:`rgba(212,184,150,.55)`, lineHeight:1.55, margin:0 }}>{m.desc}</p>
+                <div style={{ fontFamily:"serif", fontSize:15, color:`rgba(201,168,76,.3)`, marginBottom:6 }}>{m.ar}</div>
+                <p style={{ fontFamily:FONTS.display, fontSize:17, color:T.cream, marginBottom:6, fontWeight:500 }}>{m.label}</p>
+                <p style={{ fontFamily:FONTS.body, fontSize:16, color:`rgba(212,184,150,.55)`, lineHeight:1.55, margin:0 }}>{m.desc}</p>
               </motion.div>
             </FadeUp>
           ))}
@@ -819,13 +819,13 @@ function Reservas() {
     background: focus === name ? "rgba(201,168,76,.07)" : "rgba(201,168,76,.03)",
     border: `1px solid ${focus === name ? T.borderH : T.border}`,
     borderRadius:2, padding:"15px 17px",
-    color: T.cream, fontFamily:FONTS.body, fontSize:16,
+    color: T.cream, fontFamily:FONTS.body, fontSize:19,
     outline:"none", width:"100%",
     transition:"background .25s, border-color .25s"
   });
 
   const labelStyle = {
-    fontFamily:FONTS.label, fontSize:10,
+    fontFamily:FONTS.label, fontSize:13,
     letterSpacing:".2em", color:`rgba(201,168,76,.75)`,
     textTransform:"uppercase", marginBottom:7, display:"block"
   };
@@ -843,7 +843,7 @@ function Reservas() {
           <div style={{ display:"flex", justifyContent:"center", margin:"20px 0" }}>
             <OrnaDivider width={200} opacity={.45}/>
           </div>
-          <p style={{ fontFamily:FONTS.body, fontSize:16, color:T.muted, lineHeight:1.78 }}>
+          <p style={{ fontFamily:FONTS.body, fontSize:19, color:T.muted, lineHeight:1.78 }}>
             Asegura tu experiencia en Puerta del Edén. Cupos limitados cada noche para garantizar la intimidad del servicio.
           </p>
         </FadeUp>
@@ -920,7 +920,7 @@ function Reservas() {
                   background:"#25d366", border:"none", borderRadius:2,
                   cursor:"pointer", padding:"17px 24px",
                   display:"flex", alignItems:"center", justifyContent:"center", gap:12,
-                  fontFamily:FONTS.display, fontSize:15, fontWeight:700,
+                  fontFamily:FONTS.display, fontSize:18, fontWeight:700,
                   color:"#fff", letterSpacing:".12em",
                   boxShadow:"0 4px 20px rgba(37,211,102,.15)",
                   transition:"box-shadow .3s"
@@ -931,7 +931,7 @@ function Reservas() {
                 Reservar por WhatsApp
               </motion.button>
 
-              <p style={{ textAlign:"center", marginTop:14, fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.35)`, letterSpacing:".1em" }}>
+              <p style={{ textAlign:"center", marginTop:14, fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.35)`, letterSpacing:".1em" }}>
                 O llámanos directamente · +34 600 000 000
               </p>
             </div>
@@ -956,7 +956,7 @@ function Reviews() {
   const Stars = ({ n }) => (
     <div style={{ display:"flex", gap:2 }}>
       {[...Array(5)].map((_,i) => (
-        <span key={i} style={{ fontSize:13, color: i<n ? "#fbbc04" : "rgba(201,168,76,.15)" }}>★</span>
+        <span key={i} style={{ fontSize:16, color: i<n ? "#fbbc04" : "rgba(201,168,76,.15)" }}>★</span>
       ))}
     </div>
   );
@@ -973,7 +973,7 @@ function Reviews() {
             border:`1px solid rgba(251,188,4,.2)`, borderRadius:30,
             background:"rgba(251,188,4,.04)" }}>
             {[...Array(5)].map((_,i) => <span key={i} style={{ fontSize:18, color:"#fbbc04" }}>★</span>)}
-            <span style={{ fontFamily:FONTS.body, fontSize:15, color:T.muted }}>5.0 · Google Reviews</span>
+            <span style={{ fontFamily:FONTS.body, fontSize:18, color:T.muted }}>5.0 · Google Reviews</span>
           </div>
         </FadeUp>
 
@@ -983,12 +983,12 @@ function Reviews() {
               <GoldCard style={{ padding:"24px 22px" }}>
                 <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", marginBottom:12 }}>
                   <div>
-                    <p style={{ fontFamily:FONTS.display, fontSize:17, color:T.cream, fontWeight:600, margin:"0 0 5px" }}>{r.name}</p>
+                    <p style={{ fontFamily:FONTS.display, fontSize:20, color:T.cream, fontWeight:600, margin:"0 0 5px" }}>{r.name}</p>
                     <Stars n={r.stars}/>
                   </div>
-                  <span style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.3)`, letterSpacing:".05em", flexShrink:0 }}>{r.ago}</span>
+                  <span style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.3)`, letterSpacing:".05em", flexShrink:0 }}>{r.ago}</span>
                 </div>
-                <p style={{ fontFamily:FONTS.body, fontSize:15.5, color:T.muted, lineHeight:1.73, margin:0 }}>"{r.text}"</p>
+                <p style={{ fontFamily:FONTS.body, fontSize:18.5, color:T.muted, lineHeight:1.73, margin:0 }}>"{r.text}"</p>
               </GoldCard>
             </FadeUp>
           ))}
@@ -1015,11 +1015,11 @@ function Mapa() {
                 </svg>
               </div>
               <div>
-                <p style={{ fontFamily:FONTS.display, fontSize:17, color:T.cream, fontWeight:600, margin:"0 0 2px" }}>Puerta del Edén</p>
-                <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(201,168,76,.6)`, letterSpacing:".08em", margin:0 }}>Cádiz, Andalucía, España</p>
+                <p style={{ fontFamily:FONTS.display, fontSize:20, color:T.cream, fontWeight:600, margin:"0 0 2px" }}>Puerta del Edén</p>
+                <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(201,168,76,.6)`, letterSpacing:".08em", margin:0 }}>Cádiz, Andalucía, España</p>
               </div>
               <a href="https://maps.google.com/?q=Cadiz+Spain" target="_blank" rel="noopener noreferrer"
-                style={{ marginLeft:"auto", fontFamily:FONTS.label, fontSize:10, color:T.gold, letterSpacing:".12em", textDecoration:"none", textTransform:"uppercase", flexShrink:0 }}>
+                style={{ marginLeft:"auto", fontFamily:FONTS.label, fontSize:13, color:T.gold, letterSpacing:".12em", textDecoration:"none", textTransform:"uppercase", flexShrink:0 }}>
                 Cómo llegar →
               </a>
             </div>
@@ -1030,8 +1030,8 @@ function Mapa() {
               allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Ubicación"/>
             {/* footer */}
             <div style={{ padding:"14px 22px", background:"rgba(201,168,76,.03)", display:"flex", justifyContent:"space-between", alignItems:"center" }}>
-              <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.45)`, margin:0, letterSpacing:".06em" }}>Lun–Dom · 13:00 – 23:30</p>
-              <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.45)`, margin:0, letterSpacing:".06em" }}>+34 600 000 000</p>
+              <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.45)`, margin:0, letterSpacing:".06em" }}>Lun–Dom · 13:00 – 23:30</p>
+              <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.45)`, margin:0, letterSpacing:".06em" }}>+34 600 000 000</p>
             </div>
           </GoldCard>
         </FadeUp>
@@ -1064,7 +1064,7 @@ function Footer({ onNav }) {
           {["Carta","Nosotros","Reservas"].map(l => (
             <button key={l} onClick={() => onNav(l.toLowerCase())}
               style={{ background:"none", border:"none", cursor:"pointer",
-                fontFamily:FONTS.label, fontSize:10, letterSpacing:".22em",
+                fontFamily:FONTS.label, fontSize:13, letterSpacing:".22em",
                 color:`rgba(212,184,150,.4)`, textTransform:"uppercase",
                 transition:"color .25s"
               }}
@@ -1092,10 +1092,10 @@ function Footer({ onNav }) {
         </div>
 
         <div style={{ borderTop:`1px solid rgba(201,168,76,.08)`, paddingTop:22 }}>
-          <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.25)`, letterSpacing:".14em", textTransform:"uppercase", margin:"0 0 6px" }}>
+          <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.25)`, letterSpacing:".14em", textTransform:"uppercase", margin:"0 0 6px" }}>
             © 2025 Puerta del Edén · Cádiz, España
           </p>
-          <p style={{ fontFamily:FONTS.label, fontSize:10, color:`rgba(212,184,150,.15)`, letterSpacing:".1em", margin:0 }}>
+          <p style={{ fontFamily:FONTS.label, fontSize:13, color:`rgba(212,184,150,.15)`, letterSpacing:".1em", margin:0 }}>
             Todo hecho con amor · حلال
           </p>
         </div>
@@ -1132,7 +1132,7 @@ function FloatingCTA({ onClick }) {
               background:`linear-gradient(135deg, ${T.gold} 0%, ${T.copper} 100%)`,
               border:"none", borderRadius:40, cursor:"pointer",
               padding:"16px 40px",
-              fontFamily:FONTS.display, fontSize:14, fontWeight:700,
+              fontFamily:FONTS.display, fontSize:17, fontWeight:700,
               color:T.navy, letterSpacing:".18em", textTransform:"uppercase",
               whiteSpace:"nowrap"
             }}>
